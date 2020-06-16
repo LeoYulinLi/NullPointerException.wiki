@@ -78,3 +78,17 @@ index on `target_id, target_type, user_id, unique: true`
 index on `target_id, target_type`
 
 `target_type: "questions" | "answers"`
+
+## `Tags`
+| column name | type   | details          |
+|-------------|--------|------------------|
+| `id`          | bigint | primary key      |
+| `name`        | string | not null, unique |
+| `description` | text   | not null         |
+
+## `QuestionTags`
+| column name | type       | details     |
+|-------------|------------|-------------|
+| `id`          | bigint     | primary key |
+| `question`    | references | not null    |
+| `tag`         | references | not null    |
