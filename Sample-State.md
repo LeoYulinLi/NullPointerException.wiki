@@ -48,7 +48,7 @@ Some random sample state
                         "votes": 1
                     },
                     "2": {
-                        "answer_id": 12,
+                        "answer_id": 3,
                         "revision": 64,
                         "votes": 4
                     }
