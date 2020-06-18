@@ -34,20 +34,14 @@
 
 index on `target_id, target_type`
 
-`target_type: "questions" | "answers" | "comments"`
+`target_type: "post" | "comments"`
 
-## `Questions`
+## `Post`
 | column name | type       | details     |
 |-------------|------------|-------------|
 | `id`        | bigint     | primary key |
-| `created_at`      | datetime  | not null                      |
-| `updated_at`      | datetime  | not null                      |
-
-## `Answers`
-| column name | type       | details     |
-|-------------|------------|-------------|
-| `id`        | bigint     | primary key |
-| `question`  | references | not null    |
+| `parent`    | references |             |
+| `type`      | string     | not null    |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
@@ -69,15 +63,10 @@ index on `target_id, target_type, user_id, unique: true`
 ## `Comments`
 | column name | type       | details     |
 |-------------|------------|-------------|
-| `id`          | bigint     | primary key |
-| `target_id`   | bigint     | not null    |
-| `target_type` | string     | not null    |
+| `id`        | bigint     | primary key |
+| `post`      | references | not null    |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
-
-index on `target_id, target_type`
-
-`target_type: "questions" | "answers"`
 
 ## `Tags`
 | column name | type   | details          |
