@@ -1,0 +1,54 @@
+## Component Organization
+- `Root`
+    - `App`
+        - `MainNav`
+        - `SideNav`
+        - content
+        - `Footer`
+
+## Routes
+- `/`
+    - if logged in
+        - `QuestionsIndex personalized`
+    - if not logged in
+        - `Splash`
+- `/login`
+    - if logged in
+        - `Redirect to='/'`
+    - if not logged in
+        - `LoginForm`
+- `/logout`
+    - do log out stuff, no render
+- `/signup`
+    - if logged in
+        - `Redirect to='/'`
+    - if not logged in
+        - `SignupForm`
+- `/users/`
+    - `UserIndex`
+- `/users/:id`
+    - `UserProfile`
+- `/users/:id/edit` (permission)
+    - `UserProfileForm`
+- `/questions`
+    - `QuestionsIndex`
+- `/questions/:id`
+    - `QuestionsThread`
+- `/questions/:id/edit` (permission)
+    - `QuestionForm`
+- `/questions/:qid/answer/:id`
+    - just an anchor
+- `/questions/:id/answer/:id/edit` (permission)
+    - edit an answer
+- `/questions/:id/answer` (protected)
+    - `AnswerForm`
+- `/questions/ask` (protected)
+    - `QuestionForm`
+- `/posts/:id/timeline`
+    - `Timeline`
+- `/tags/`
+    - `TagIndex`
+- `/tags/:tag_name`
+    - `TagDetails`
+- `/tags/:tag_name` (permission)
+    - `TagForm`
