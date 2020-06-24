@@ -9,7 +9,7 @@
 ### 2. Better Stuff (w13d2)
 - reputations
 ## 3. Post (Questions / Answers)
-### 1. Basic Stuff (w12d2)
+### 1. Basic Stuff (w12d2/12d3)
 - post form (create / edit)
     - note: editing is not actually editing, it is create a new revision
 - index listing
@@ -27,13 +27,13 @@
     - notification
 - even better formatting
     - editor (WYSIWYG w/ Markdown) (lib)
-## 4. Vote (w12d3)
+## 4. Vote (w12d4)
 - cast vote
 - vote button
 - tally
 - unvote
 ## 5. Post Index
-### 1. Basic Stuff (w12d3)
+### 1. Basic Stuff (w12d4)
 - show summary
     - numbers of votes, answers
     - title
@@ -46,14 +46,14 @@
 - sorted by
 - filter
 ## 6. Tags
-### 1. Basic Stuff (w12d3)
+### 1. Basic Stuff (w12d4)
 - create tag
 - edit tag
 - show tag
 ### 2. Stuff?
 - delete tag
 ## 7. Search
-### 1. Basic Stuff (w12d3 / w12d4)
+### 1. Basic Stuff (w12d4 / w12d5)
 - reuse index
 - probably using query string
 - just use SQL `like` stuff
@@ -69,11 +69,10 @@
 - by answer count
 - etc
 ## 8. Comments
-### 1. Basic Stuff (w12d4)
+### 1. Basic Stuff (w12d5)
 - write / edit
 - delete
 - vote
 - list
-## 9. Improved Styling If Needed (w12d4)
-- basically a heroku setup and overdue catch up day
+## 9. Improved Styling If Needed (w12d5)
 ## 10. Production README (w13d4)
