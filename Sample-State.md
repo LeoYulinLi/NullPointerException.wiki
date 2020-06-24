@@ -102,9 +102,7 @@ Some random sample state
         }
     },
     "session": {
-        "user": {
-            "username": "cat"
-        }
+        "user_id": 1
     },
     "ui": {
         "loading": false
