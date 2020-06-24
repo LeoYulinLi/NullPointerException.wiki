@@ -13,15 +13,14 @@
 - `/api/questions` `GET` - list all questions
 - `/api/questions` `POST` - create new question
 - `/api/questions/:id` `GET` - get a thread
-- `/api/questions/:id` `PATCH` - edit a question
+- `/api/posts/:id` `PATCH` - edit a question # note the id is post id not question id
 - `/api/questions/:id` `DELETE` - delete a question
 
 ## Answers
-- `/api/questions/:id/answers` `GET` - get all answers to a question
 - `/api/questions/:id/answers` `POST` - answer a question
 - `/api/questions/:qid/answers/:id` `GET` - get an answer (probably not needed)
-- `/api/questions/:qid/answers/:id` `PATCH` - edit an answer
-- `/api/questions/:qid/answers/:id` `DELETE` - delete an anser
+- `/api/posts/:id` `PATCH` - edit an answer
+- `/api/posts/:id` `DELETE` - delete an anser
 
 ## Comment
 - `/api/questions/:id/comments` `GET` - get all comments of a question
