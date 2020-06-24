@@ -27,14 +27,10 @@
 | `note`        | string     | not null          |
 | `title`       | string     |                   |
 | `body`        | string     | not null          |
-| `target_id`   | bigint     | not null          |
-| `target_type` | string     | not null          |
+| `post_id`     | references | not null, indexed |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
-index on `target_id, target_type`
-
-`target_type: "post" | "comments"`
 
 ## `Post`
 | column name | type       | details     |
