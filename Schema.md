@@ -27,17 +27,23 @@
 | `note`        | string     | not null          |
 | `title`       | string     |                   |
 | `body`        | string     | not null          |
-| `post_id`     | references | not null, indexed |
+| `post`        | references | not null, indexed |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
+
+## `Questions`
+| column name | type       | details     |
+|-------------|------------|-------------|
+| `id`        | bigint     | primary key |
+| `created_at`      | datetime  | not null                      |
+| `updated_at`      | datetime  | not null                      |
 
 ## `Post`
 | column name | type       | details     |
 |-------------|------------|-------------|
 | `id`        | bigint     | primary key |
-| `parent`    | references |             |
-| `type`      | string     | not null    |
+| `question`  | references | not null    |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
