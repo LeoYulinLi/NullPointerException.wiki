@@ -15,10 +15,11 @@
 - index listing
 - thread
     - show posts of both questions and answers
-- mark for deletion / direct deletion
+- direct deletion
     - user cannot delete a thread if there are other content depended on it
     - user cannot delete other people's stuff
 ### 2. Better Stuff (w12d5)
+- mark for deletion (require permission system)
 - allow formatting in body (lib) 
     - code highlighting (lib)
     - markdown (lib)
